@@ -1,0 +1,11 @@
+#!/bin/sh
+
+set -euo pipefail
+
+DEFAULT_FILE_CFG=/app/code-tools/phpstan.neon 
+if [ -f "./phpstan.neon" ]; then
+    DEFAULT_FILE_CFG=./phpstan.neon
+fi
+
+set -x
+exec phpstan analyze -c ${DEFAULT_FILE_CFG} --no-progress --error-format table "$@"

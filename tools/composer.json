@@ -1,0 +1,32 @@
+{
+    "name": "ps-modules/codethooloo",
+    "type": "library",
+    "scripts": {
+        "phpcs": "phpcs --colors",
+        "phpstan": "phpstan --version",
+        "psalm": "psalm --version",
+        "phpmd": "phpmd --version"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tests\\": "tests/php"
+        }
+    },
+    "require": {
+        "squizlabs/php_codesniffer": "3.7.2",
+        "vimeo/psalm": "5.11.0",
+        "phpstan/phpstan": "1.10.15",
+        "phpmd/phpmd": "2.13.0",
+        "friendsofphp/php-cs-fixer": "3.16.0",
+        "psalm/plugin-phpunit": "0.18.4",
+        "psalm/plugin-mockery": "1.1.0",
+        "jangregor/phpstan-prophecy": "^1.0",
+        "phpstan/phpstan-phpunit": "^1.1",
+        "alexeyshockov/guzzle-psalm-plugin": "1.0.0",
+        "phpstan/phpstan-mockery": "^1.1",
+        "phpstan/phpstan-deprecation-rules": "^1.1"
+    },
+    "config": {
+        "bin-dir": "/usr/bin"
+    }
+}

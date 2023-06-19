@@ -1,0 +1,12 @@
+#!/bin/sh
+
+set -euo pipefail
+
+DEFAULT_FILE_CFG=/app/code-tools/phpcs.xml 
+if [ -f "./phpcs.xml" ]; then
+    DEFAULT_FILE_CFG=./phpcs.xml
+fi
+
+set -x
+exec phpcs --standard=${DEFAULT_FILE_CFG} --extensions=php --colors "$@"
+

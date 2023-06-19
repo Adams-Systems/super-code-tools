@@ -1,0 +1,8 @@
+#!/bin/sh
+
+set -euo pipefail
+
+for tool in "phpcs-check" "psalm-check" "phpmd-check" "phpstan-check"
+do
+    $tool "$@"
+done

@@ -1,0 +1,11 @@
+#!/bin/sh
+
+set -euo pipefail
+
+DEFAULT_FILE_CFG=/app/code-tools/.prettierrc.json
+if [ -f "./.prettierrc.json" ]; then
+    DEFAULT_FILE_CFG=./.prettierrc.json
+fi
+
+set -x
+exec npx --prefix /app/code-tools/ prettier --config "$DEFAULT_FILE_CFG" --check "$@"

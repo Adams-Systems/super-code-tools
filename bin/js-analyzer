@@ -1,0 +1,8 @@
+#!/bin/sh
+
+set -euo pipefail
+
+for tool in "eslint-check" "prettier-check"
+do
+    $tool "$@"
+done

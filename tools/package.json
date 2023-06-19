@@ -1,0 +1,15 @@
+{
+    "name": "code-tools",
+    "version": "1.0.0",
+    "description": "Tools to check code quality in JS, TS, CSS files etc.",
+    "main": "index.js",
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "eslint": "8.41.0",
+        "prettier": "2.8.8",
+        "@typescript-eslint/eslint-plugin": "5.59.7",
+        "@typescript-eslint/parser": "5.59.7",
+        "typescript": "5.0.4"
+    }
+}

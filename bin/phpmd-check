@@ -1,0 +1,15 @@
+#!/bin/sh
+
+set -euo pipefail
+
+DEFAULT_FILE_CFG=/app/code-tools/phpmd.xml 
+if [ -f "./phpmd.xml" ]; then
+    DEFAULT_FILE_CFG=./phpmd.xml
+fi
+
+set -x
+# PHPMD does not work with arguments separated by spaces, so we pass each argument separately
+for file in "$@"
+do
+    phpmd "$file" ansi ${DEFAULT_FILE_CFG}
+done
