@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-DEFAULT_FILE_CFG=/app/code-tools/phpmd.xml 
+DEFAULT_FILE_CFG=/app/tools/phpmd.xml
 if [ -f "./phpmd.xml" ]; then
     DEFAULT_FILE_CFG=./phpmd.xml
 fi

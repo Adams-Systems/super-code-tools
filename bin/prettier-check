@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-DEFAULT_FILE_CFG=/app/code-tools/.prettierrc.json
+DEFAULT_FILE_CFG=/app/tools/.prettierrc.json
 if [ -f "./.prettierrc.json" ]; then
     DEFAULT_FILE_CFG=./.prettierrc.json
 fi

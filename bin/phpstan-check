@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-DEFAULT_FILE_CFG=/app/code-tools/phpstan.neon 
+DEFAULT_FILE_CFG=/app/tools/phpstan.neon
 if [ -f "./phpstan.neon" ]; then
     DEFAULT_FILE_CFG=./phpstan.neon
 fi

@@ -1,8 +1,8 @@
 includes:
-  - /app/code-tools/vendor/jangregor/phpstan-prophecy/extension.neon
-  - /app/code-tools/vendor/phpstan/phpstan-phpunit/extension.neon
-  - /app/code-tools/vendor/phpstan/phpstan-mockery/extension.neon
-  - /app/code-tools/vendor/phpstan/phpstan-deprecation-rules/rules.neon
+  - /app/tools/vendor/jangregor/phpstan-prophecy/extension.neon
+  - /app/tools/vendor/phpstan/phpstan-phpunit/extension.neon
+  - /app/tools/vendor/phpstan/phpstan-mockery/extension.neon
+  - /app/tools/vendor/phpstan/phpstan-deprecation-rules/rules.neon
 
 parameters:
   level: 5

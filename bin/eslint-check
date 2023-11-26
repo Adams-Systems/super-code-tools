@@ -1,11 +1,10 @@
 #!/bin/sh
 
 set -euo pipefail
-DEFAULT_FILE_CFG=/app/code-tools/.eslintrc.json
+DEFAULT_FILE_CFG=/app/tools/.eslintrc.json
 if [ -f "./.eslintrc.json" ]; then
     DEFAULT_FILE_CFG=./.eslintrc.json
 fi
 
 set -x
 exec npx --prefix /app/code-tools/ eslint -c "$DEFAULT_FILE_CFG" --no-eslintrc "$@"
-

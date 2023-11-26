@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-DEFAULT_FILE_CFG=/app/code-tools/psalm.xml
+DEFAULT_FILE_CFG=/app/tools/psalm.xml
 if [ -f "./psalm.xml" ]; then
     DEFAULT_FILE_CFG=./psalm.xml
 fi
