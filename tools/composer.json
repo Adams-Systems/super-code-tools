@@ -1,5 +1,5 @@
 {
-    "name": "ps-modules/codethooloo",
+    "name": "adamaraujodelima/code-tools",
     "type": "library",
     "scripts": {
         "phpcs": "phpcs --colors",
