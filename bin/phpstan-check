@@ -8,4 +8,4 @@ if [ -f "./phpstan.neon" ]; then
 fi
 
 set -x
-exec phpstan analyze -c ${DEFAULT_FILE_CFG} --no-progress --error-format table "$@"
+exec /app/tools/vendor/bin/phpstan analyze -c ${DEFAULT_FILE_CFG} --no-progress --error-format table "$@"

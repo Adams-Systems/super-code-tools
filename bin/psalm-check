@@ -8,4 +8,4 @@ if [ -f "./psalm.xml" ]; then
 fi
 
 set -x
-exec psalm --config=${DEFAULT_FILE_CFG} --show-info=true "$@"
+exec /app/tools/vendor/bin/psalm --config=${DEFAULT_FILE_CFG} --show-info=true "$@"

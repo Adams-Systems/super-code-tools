@@ -1,8 +1,11 @@
-FROM php:8.2-fpm-alpine
+FROM php:8.3-cli-alpine
 
 # Install Node tools and php extensions
 RUN apk update && apk add build-base icu-dev libxml2-dev nodejs npm composer \
-    php-intl php-xml php-xmlwriter php-dom php-simplexml php-tokenizer
+    php-intl php-xml php-xmlwriter php-dom php-simplexml php-tokenizer php-opcache
+
+# Configure PHP opcache
+COPY ./php/opcache.ini /usr/local/etc/php/conf.d/opcache.ini
 
 ENV PHP_MEMORY_LIMIT=-1
 

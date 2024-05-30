@@ -11,5 +11,5 @@ set -x
 # PHPMD does not work with arguments separated by spaces, so we pass each argument separately
 for file in "$@"
 do
-    phpmd "$file" ansi ${DEFAULT_FILE_CFG}
+    /app/tools/vendor/bin/phpmd "$file" ansi ${DEFAULT_FILE_CFG}
 done

@@ -8,4 +8,4 @@ if [ -f "./phpcs.xml" ]; then
 fi
 
 set -x
-exec phpcs --standard=${DEFAULT_FILE_CFG} --extensions=php --colors "$@"
+exec /app/tools/vendor/bin/phpcs --standard=${DEFAULT_FILE_CFG} --extensions=php --colors "$@"
