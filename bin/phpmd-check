@@ -7,9 +7,27 @@ if [ -f "./phpmd.xml" ]; then
     DEFAULT_FILE_CFG=./phpmd.xml
 fi
 
+# Exit if first argument is not set or empty
+if [ -z "$1" ]; then
+    echo "No format specified. Use ansi, baseline, checkstyle, github, gitlab, html, json, sarif, text or xml."
+    exit 1
+fi
+
+FORMATS="ansi, baseline, checkstyle, github, gitlab, html, json, sarif, text, xml"
+
+# Exit if the fist argument is not a valid format from the list
+if ! echo ${FORMATS} | grep -q $1; then
+    echo "Invalid format. Use ansi, baseline, checkstyle, github, gitlab, html, json, sarif, text or xml."
+    exit 1
+fi
+
+FORMAT=$1
+shift
+
 set -x
+
 # PHPMD does not work with arguments separated by spaces, so we pass each argument separately
 for file in "$@"
 do
-    /app/tools/vendor/bin/phpmd "$file" ansi ${DEFAULT_FILE_CFG}
+    /app/tools/vendor/bin/phpmd "$file" ${FORMAT} ${DEFAULT_FILE_CFG}
 done
