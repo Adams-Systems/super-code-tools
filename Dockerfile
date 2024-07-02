@@ -16,4 +16,6 @@ RUN composer -d /app/tools install --no-scripts --no-plugins
 # Install NPM packages
 RUN cd /app/tools && npm ci
 
+RUN ln -s /app/tools /app/code-tools
+
 WORKDIR /app/tools
