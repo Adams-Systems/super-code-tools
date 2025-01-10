@@ -22,7 +22,8 @@ updates:
       - "composer"
     open-pull-requests-limit: 5
 
-  - package-ecosystem: "docker"    
+  - package-ecosystem: "docker"
+    directory: "/"
     schedule:
       interval: "weekly"
     commit-message:
