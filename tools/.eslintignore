@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+coverage/
+*.min.js
+*.bundle.js
+*.json
+*.lock
+*.log
+.vscode/
+.idea/
+.DS_Store
+.git/
+.gitignore
+.env
+.env.local
