@@ -8,7 +8,7 @@
     "devDependencies": {
         "eslint": "9.26.0",
         "prettier": "3.5.3",
-        "@typescript-eslint/eslint-plugin": "8.32.0",
+        "@typescript-eslint/eslint-plugin": "8.32.1",
         "@typescript-eslint/parser": "8.32.1",
         "typescript": "5.8.3"
     }
