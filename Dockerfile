@@ -5,7 +5,7 @@ RUN apk update && apk add build-base icu-dev libxml2-dev nodejs npm composer \
     php-intl php-xml php-xmlwriter php-dom php-simplexml php-tokenizer
 
 # Configure PHP opcache
-COPY ./php/php.ini-development /usr/local/etc/php/php.ini
+COPY ./php/php.ini-production /usr/local/etc/php/php.ini
 COPY ./php/opcache.ini /usr/local/etc/php/conf.d/opcache.ini
 RUN docker-php-ext-install opcache
 
