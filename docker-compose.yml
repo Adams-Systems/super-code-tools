@@ -1,6 +1,7 @@
 services:
-  tools:
+  app:
     build: .
+    image: code-tools-app:latest
     tty: true
     working_dir: /app
     volumes:
