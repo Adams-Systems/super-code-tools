@@ -26,8 +26,7 @@ shift
 
 set -x
 
-# PHPMD does not work with arguments separated by spaces, so we pass each argument separately
-for file in "$@"
-do
-    /app/tools/vendor/bin/phpmd "$file" ${FORMAT} ${DEFAULT_FILE_CFG}
-done
+# Split files with comma
+FILES=$(echo "$@" | tr ' ' ',')
+
+/app/tools/vendor/bin/phpmd "$FILES" ${FORMAT} ${DEFAULT_FILE_CFG}
