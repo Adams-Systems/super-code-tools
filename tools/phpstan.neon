@@ -11,3 +11,9 @@ parameters:
     - .
   excludePaths:
     - vendor
+  parallel:
+    maximumNumberOfProcesses: 1
+    processTimeout: 300
+  memoryLimits:
+    analysedCodeMaxMemoryUsage: 512M
+    resultCacheMaxMemoryUsage: 256M
