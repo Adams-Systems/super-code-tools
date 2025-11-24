@@ -1,4 +1,4 @@
-FROM php:8.4-cli-alpine
+FROM php:8.5-cli-alpine
 
 # Install Node tools and php extensions
 RUN apk update && apk add build-base icu-dev libxml2-dev nodejs npm composer \
